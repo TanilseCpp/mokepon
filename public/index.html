@@ -1,0 +1,101 @@
+<html>
+    <head>
+
+	    <meta charset="utf-8" />
+
+	    <title>MOKEPON🔥💧🌿</title>
+
+        <link rel="stylesheet" href="./styles.css">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    </head>
+
+    <body>
+
+        <section id= seleccionar-mascota>
+
+            <h1 id="title">¡MOKEPON!</h1>
+
+            <h2 class = "subtitle">Elige tu mascota</h2>
+
+            <div id = 'contenedor-tarjetas' class = "tarjetas"></div>        
+
+            <button id="boton-mascota">Seleccionar</button>
+
+            <p id = "nombre-creador">Creado por Tanilse Cano</p>
+
+        </section>
+
+        <section id = "ver-mapa">
+
+            <h2 class = "subtitle">Recorre el mapa con tu mokepon</h2>
+
+            <canvas id = "mapa"></canvas>
+
+                <button ontouchend="detenerMovimiento()"
+                        ontouchstart = "moverArriba()"
+                        onmouseup="detenerMovimiento()"
+                        onmousedown = "moverArriba()"
+                        >⬆️</button>
+
+                <div>
+                    <button
+                    ontouchend="detenerMovimiento()"
+                    ontouchstart = "moverIzquierda()"
+                    onmouseup="detenerMovimiento()"
+                    onmousedown = "moverIzquierda()"
+                    >⬅️</button>
+                    
+                    <button
+                    ontouchend="detenerMovimiento()"
+                    ontouchstart = "moverAbajo()"
+                    onmouseup="detenerMovimiento()" 
+                    onmousedown = "moverAbajo()"
+                    >⬇️</button>
+
+                    <button
+                    ontouchend="detenerMovimiento()"
+                    ontouchstart = "moverDerecha()"
+                    onmouseup="detenerMovimiento()"
+                    onmousedown = "moverDerecha()"
+                    >➡️</button>
+
+                </div>
+
+        </section>
+
+        <section id= seleccionar-ataque>
+
+            <h1 id="title">¡MOKEPON!</h1>
+
+            <h2 class = "subtitle">Elige tu ataque</h2>
+
+            <div id = "contenedor-ataques" class = "botones-ataque"></div>
+
+            <div id="mensajes">
+
+                <p id = "resultado">¡Suerte!</p>
+
+                <section id="reiniciar">
+                    <button id="boton-reiniciar">Reiniciar</button>
+                </section>
+            </div>
+
+            <div id = "ataques">
+                <div id="ataques-jugador">
+                    <p id="victoria-jugador">0</p>
+                    <p id="mascota-jugador"></p>
+                    <div id = "ataques-jugador"></div>
+                </div>
+
+                <div id="ataques-enemigo">
+                    <p id="victoria-enemigo">0</p>
+                    <p id="mascota-enemigo"></p>
+                    <div id = "ataques-enemigo"></div>
+                </div>   
+            </div>
+        </section>
+        <script src="./mokepon.js"></script>
+    </body>
+</html>

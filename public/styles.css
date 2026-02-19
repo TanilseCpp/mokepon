@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Yuji+Boku&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans+Pinstripe:ital@0;1&family=Press+Start+2P&family=Yuji+Boku&display=swap');
+
+body {
+    font-family: "Press Start 2P", system-ui;
+    background-image: url('./imagenes/fondonegro.png');
+    background-size: cover;
+}
+
+#seleccionar-mascota {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#title {
+    color: yellow;
+    font-size: 50px;
+}
+
+.subtitle {
+    color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tarjetas, .botones-ataque {
+    display: flex;
+    gap: 10px;
+}
+
+.tarjeta-seleccion {
+    width: 350px;
+    height: 200px;
+    background-color: khaki;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    border: 5px double orange;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+
+.tarjeta-seleccion img {
+    width: 150px;
+}
+
+input {
+    display :none
+}
+
+input:hover + label{
+    background-color: yellow;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+input:checked + label{
+    background-color: orange;
+}
+
+#boton-mascota {
+    width: 250px;
+    height: 50px;
+    background-color: orange;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    border: 5px double khaki;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: "Press Start 2P", system-ui;
+}
+
+#seleccionar-ataque{
+    flex-direction: column;
+    align-items: center;
+}
+
+.boton-ataque{
+    width: 80px;
+    height: 50px;
+    background-color: khaki;
+    padding: 10px;
+    margin: 10px;
+    border: 5px double orange;
+    border-radius: 15px;
+    box-sizing: border-box;
+    font-family: "Press Start 2P", system-ui;
+}
+
+#mensajes {
+    color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#boton-reiniciar {
+    width: 250px;
+    height: 50px;
+    background-color: red;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: "Press Start 2P", system-ui;
+}
+
+#ataques {
+    display: grid;
+    grid-template-columns: 200px 200px;
+    color: white;
+}
+
+#victoria-jugador, #victoria-enemigo {
+    font-size: 32px;
+    margin-bottom: 0;
+}
+
+#ataques-jugador, #ataques-enemigo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#nombre-creador {
+    font-family: "Alumni Sans Pinstripe", sans-serif;
+    font-weight: 1000;
+    color: orange;
+    width: 1400px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+#ver-mapa {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#ver-mapa button {
+    width: 60px;
+    height: 40px;
+    background-color: yellow;
+    margin: 2px;
+    border-radius: 15px;
+    box-sizing: border-box;
+    font-family: "Press Start 2P", system-ui;
+}
+
+button:hover {
+    background-color: yellow;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+@media (max-width: 560px) {
+    .tarjetas, .botones-ataque, .subtitle {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 300px) {
+    #ver-mapa div {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+}
+
+
